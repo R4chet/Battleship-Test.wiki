@@ -6,6 +6,7 @@ Welcome to the Battleship-Test wiki!
 ## Methods and Classes
 ### MainGame
 The main game is where most of the program is run. its methods are:
+
 **Output Components**
 * mainMenu() : Prints main menu screen
 * printBoard(char[][] array) : Prints game board
